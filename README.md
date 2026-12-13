@@ -1,81 +1,107 @@
-## Hi 👋, I'm Odanis Esquea
+I'm a self-taught programmer who enjoys building things, figuring out 
+how they work, and occasionally breaking them in the process.
 
-Welcome to my GitHub! I'm a passionate software engineer and problem-solver with a love for building scalable, efficient, and maintainable solutions.  
+I started with web development, but I've always been fascinated by video
+games and the systems behind them. Lately, I've been diving deeper into
+C++ and game programming.
 
-## About Me  
-- 💻 **Passionate Technologist**: I specialize in leveraging modern tools and frameworks to build scalable, efficient, and innovative solutions. I’m driven by a commitment to quality and growth.   
-- 📚 **Lifelong Learner**: Always exploring new technologies, from headless CMS setups to API optimizations with NestJS and Express.js.  
-- 🛠 **Organized Builder**: Skilled in monorepo management, TypeScript configurations, and creating seamless CI/CD pipelines.  
-- 🌐 **Web and Cloud Expert**: With tools like Coolify, Nginx, and Cloudflare, I ensure robust, secure, and scalable deployments.
+## A little about me
 
----
+- 🐧 Arch Linux user, btw.
+- Neovim is my editor of choice.
+- I love turn-based RPGs, FPS, and survival horror games.
+- Chrono Trigger (SNES) is my favorite game of all time.
+- I enjoy understanding how things work under the hood.
+- Always learning something new, usually out of curiosity.
+
+## What I'm currently up to
+
+I'm developing my own game using C++20 and raylib, combining
+my love for programming, video games and storytelling.
+
+It's a passion project that gives me the freedom to experiment
+with new ideas, explore game development, and learn along the way.
+
+More about it when the time comes. 👀
+
+## Things I like working with
+
+### Programming Languages
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=cpp" width="48" title="C++" alt="C++"/>
+  <img src="https://skills.syvixor.com/api/icons?i=typescript" width="48" title="TypeScript" alt="TypeScript"/>
+  <img src="https://skills.syvixor.com/api/icons?i=javascript" width="48" title="JavaScript" alt="JavaScript"/>
+  <img src="https://skills.syvixor.com/api/icons?i=lua" width="48" title="Lua" alt="Lua"/>
+  <img src="https://skills.syvixor.com/api/icons?i=python" width="48" title="Python" alt="Python"/>
+  <img src="https://skills.syvixor.com/api/icons?i=bash" width="48" title="Bash" alt="Bash"/>
+</p>
+
+### Web Development
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=nodejs" width="48" title="Node.js" alt="Node.js"/>
+  <img src="https://skills.syvixor.com/api/icons?i=nestjs" width="48" title="NestJS" alt="NestJS"/>
+  <img src="https://skills.syvixor.com/api/icons?i=expressjs" width="48" title="Express.js" alt="Express.js"/>
+  <img src="https://skills.syvixor.com/api/icons?i=reactjs" width="48" title="React" alt="React"/>
+  <img src="https://skills.syvixor.com/api/icons?i=nextjs" width="48" title="Next.js" alt="Next.js"/>
+  <img src="https://skills.syvixor.com/api/icons?i=prisma" width="48" title="Prisma" alt="Prisma"/>
+  <img src="https://skills.syvixor.com/api/icons?i=graphql" width="48" title="GraphQL" alt="GraphQL"/>
+  <img src="https://skills.syvixor.com/api/icons?i=jest" width="48" title="Jest" alt="Jest"/>
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=postgresql" width="48" title="PostgreSQL" alt="PostgreSQL"/>
+  <img src="https://skills.syvixor.com/api/icons?i=mariadb" width="48" title="MariaDB" alt="MariaDB"/>
+  <img src="https://skills.syvixor.com/api/icons?i=mongodb" width="48" title="MongoDB" alt="MongoDB"/>
+  <img src="https://skills.syvixor.com/api/icons?i=mysql" width="48" title="MySQL" alt="MySQL"/>
+  <img src="https://skills.syvixor.com/api/icons?i=redis" width="48" title="Redis" alt="Redis"/>
+</p>
+
+### Game Development
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=raylib" width="48" title="raylib" alt="raylib"/>
+  <img src="https://skills.syvixor.com/api/icons?i=godot" width="48" title="Godot" alt="Godot"/>
+</p>
+
+### Infrastructure & Other Tools
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=git" width="48" title="Git" alt="Git"/>
+  <img src="https://skills.syvixor.com/api/icons?i=cmake" width="48" title="CMake" alt="CMake"/>
+  <img src="https://skills.syvixor.com/api/icons?i=docker" width="48" title="Docker" alt="Docker"/>
+  <img src="https://skills.syvixor.com/api/icons?i=githubactions" width="48" title="GitHub Actions" alt="GitHub Actions"/>
+  <img src="https://skills.syvixor.com/api/icons?i=nginx" width="48" title="Nginx" alt="Nginx"/>
+  <img src="https://skills.syvixor.com/api/icons?i=aws" width="48" title="Amazon Web Services" alt="AWS"/>
+  <img src="https://skills.syvixor.com/api/icons?i=cloudflare" width="48" title="Cloudflare" alt="Cloudflare"/>
+</p>
+
+## My little corner of the universe
+
+- **OS:** Arch Linux
+- **Compositor:** Hyprland
+- **Editor:** Neovim
+- **Terminal:** Kitty
+- **Shell:** Zsh
+
+## GitHub Stats
 
 <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=300 align="center" src="https://github-readme-stats-git-master-odanis-esqueas-projects.vercel.app/api/top-langs/?username=ReiseArnor&theme=radical&langs_count=20&layout=compact&card_width=320" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats-git-master-odanis-esqueas-projects.vercel.app/api/top-langs/?username=ReiseArnor&theme=radical&langs_count=10&layout=compact&card_width=400"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats-git-master-odanis-esqueas-projects.vercel.app/api/top-langs/?username=ReiseArnor&theme=default&langs_count=10&layout=compact&card_width=400"
+    />
+    <img
+      src="https://github-readme-stats-git-master-odanis-esqueas-projects.vercel.app/api/top-langs/?username=ReiseArnor&theme=default&langs_count=10&layout=compact&card_width=400"
+      alt="Top Languages"
+    />
+  </picture>
 </a>
-
----
-
-### :hammer_and_wrench: Languages and Tools :
-
-<table>
-  <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" title="Linux"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" title="C++"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" title="JavaScript"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" title="TypeScript"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" title="Python"/></td>
-  </tr>
-
-  <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" width="40" title="Lua"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="40" title="Node.js"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original-wordmark.svg" width="40" title="Express"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original-wordmark.svg" width="40" title="NestJS"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="40" title="Nginx"/></td>
-  </tr>
-
-  <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" width="40" title="MongoDB"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="40" title="MySQL"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original-wordmark.svg" width="40" title="MariaDB"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" width="40" title="PostgreSQL"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" title="AWS"/></td>
-  </tr>
-
-  <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" title="Git"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" width="40" title="Docker"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="40" title="GitHub Actions"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/travis/travis-original-wordmark.svg" width="40" title="Travis CI"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/heroku/heroku-plain-wordmark.svg" width="40" title="Heroku"/></td>
-  </tr>
-
-  <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg" width="40" title="Django"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" width="40" title="Selenium"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" width="40" title="Jest"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original-wordmark.svg" width="40" title="Next.js"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" width="40" title="GraphQL"/></td>
-  </tr>
-
-  <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bulma/bulma-plain.svg" width="40" title="Bulma"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" title="React"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/qt/qt-original.svg" width="40" title="Qt"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="40" title="Postman"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original-wordmark.svg" width="40" title="Redis"/></td>
-  </tr>
-
-  <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="40" title="PHP"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jekyll/jekyll-original.svg" width="40" title="Jekyll"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unrealengine/unrealengine-original.svg" width="40" title="Unreal Engine"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original-wordmark.svg" width="40" title="Godot"/></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="40" title="Bash"/></td>
-  </tr>
-</table>
-
----
-### 🏆 Github Trophies:
-[![trophy](https://github-profile-trophy-five-lilac.vercel.app/?username=ReiseArnor&theme=radical)](https://github.com/ryo-ma/github-profile-trophy)
